@@ -42,12 +42,12 @@ export function HeroCarousel(){
           <Link href="/servicos" className="button button-dark">Conheça nossos atendimentos <ArrowUpRight size={18}/></Link>
           <Link href="/sobre" className="text-link">Nossa história <ArrowRight size={17}/></Link>
         </div>
-        <p className="hero-carousel-location">Um projeto social feito com afeto na Baixada Santista.</p>
+        <p className="hero-carousel-location">Neuropsicopedagogia e apoio escolar presencial em Santos (Vila São Jorge) · Famílias da Baixada Santista, Litoral e Estado de SP.</p>
       </div>
-      <div className="hero-carousel-art" aria-hidden="true">
+      <div className="hero-carousel-art">
         {slides.map((s,i)=><picture key={s.image} className={"hero-carousel-picture"+(current===i?" active":"")} aria-hidden={current!==i}>
           <source media="(max-width: 760px)" srcSet={`/images/campanha/hero-${s.image}-mobile.webp`}/>
-          <Image src={`/images/campanha/hero-${s.image}.webp`} width={1500} height={850} priority={i===0} loading={i===0?"eager":"lazy"} sizes="(max-width: 760px) 96vw, (max-width: 1100px) 60vw, 56vw" alt="" unoptimized={false}/>
+          <Image src={`/images/campanha/hero-${s.image}.webp`} width={1500} height={850} priority={i===0} loading={i===0?"eager":"lazy"} sizes="(max-width: 760px) 96vw, (max-width: 1100px) 60vw, 56vw" alt={s.alt} unoptimized={false}/>
         </picture>)}
       </div>
       <div className="hero-carousel-controls" aria-label="Navegação dos destaques">

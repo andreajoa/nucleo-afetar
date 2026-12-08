@@ -1,17 +1,235 @@
-import type {Metadata} from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
-import {notFound} from "next/navigation";
-import {services,SITE_URL,SITE_NAME} from "@/lib/data";
-import {PageHero} from "@/components/PageHero";
-const practical:Record<string,{need:string;process:string;home:string}>={
- neuropsicopedagogia:{need:"Quando a família percebe dificuldades persistentes para aprender, manter a atenção nas atividades escolares ou organizar o que foi estudado, uma conversa pode ajudar a compreender qual apoio educacional procurar.",process:"O primeiro passo é ouvir a família e conhecer a trajetória escolar. A observação das habilidades de aprendizagem orienta o planejamento de atividades e os objetivos do acompanhamento. O percurso é individualizado, sem promessa de resultado ou prazo igual para todas as crianças.",home:"Conte em quais atividades aparecem as dificuldades, o que a criança gosta de fazer e quais estratégias a escola já utiliza. Informações sensíveis e documentos devem ser discutidos com a equipe em canal adequado, depois do primeiro contato."},
- "orientacao-parental":{need:"Dúvidas sobre rotina de estudos, autonomia e participação na vida escolar podem ser acolhidas em uma conversa de orientação parental. O foco é apoiar os responsáveis nas situações ligadas à aprendizagem e à educação.",process:"A equipe escuta os desafios da família e ajuda a pensar em estratégias possíveis para sua realidade. As orientações consideram o ritmo da criança, os recursos disponíveis e o diálogo com a escola.",home:"Escolha uma situação concreta que gostaria de conversar: organizar o horário de estudo, acompanhar a lição ou tornar as transições da rotina mais previsíveis. Não é necessário chegar com todas as respostas."},
- "acompanhamento-pedagogico":{need:"O acompanhamento pedagógico pode apoiar crianças que precisam de continuidade e organização para participar das atividades escolares. A proposta considera tanto habilidades já desenvolvidas quanto demandas que ainda precisam de apoio.",process:"A partir das necessidades apresentadas, são planejadas atividades e estratégias de aprendizagem. O acompanhamento permite observar o processo e ajustar as propostas, respeitando o percurso de cada estudante.",home:"Relate como é a rotina de estudo e quais atividades escolares são mais difíceis. Materiais escolares podem ser combinados com a equipe antes do encontro."},
- "reforco-escolar":{need:"Dificuldades em alfabetização, leitura, escrita ou matemática podem motivar a busca por reforço escolar. O apoio retoma conteúdos e cria oportunidades de prática com atenção ao ritmo da criança.",process:"As propostas partem das demandas escolares e do que o estudante já consegue fazer. O objetivo é apoiar a compreensão e a participação nas atividades, sem comparações entre crianças.",home:"Ao entrar em contato, informe o ano escolar e os conteúdos em que percebe maior dificuldade. A equipe conversará sobre as possibilidades de apoio e disponibilidade."},
- intervencoes:{need:"Algumas crianças precisam de atividades planejadas para objetivos específicos de aprendizagem, como organização, atenção nas tarefas e uso de estratégias para lembrar o que estudaram.",process:"A proposta educacional considera as habilidades e necessidades identificadas. Materiais e atividades são escolhidos para objetivos possíveis, com acompanhamento do processo e ajustes quando necessários.",home:"Compartilhe exemplos do dia a dia escolar e as estratégias que já ajudaram. O planejamento é construído com a família, respeitando os limites da atuação educacional."},
- "educacao-inclusiva":{need:"Quando materiais, rotinas ou formas de participação criam barreiras à aprendizagem, o apoio à educação inclusiva ajuda a pensar em recursos e adaptações pedagógicas.",process:"A equipe considera as necessidades da criança e o contexto educacional para propor estratégias e materiais. Quando pertinente, o diálogo com a escola contribui para uma participação mais significativa.",home:"Conte quais situações dificultam a participação da criança e quais recursos já são utilizados. Não é necessário informar diagnósticos no formulário inicial."},
- "familia-escola":{need:"Nem sempre é simples compreender uma dificuldade escolar ou conversar sobre ela com os profissionais que acompanham a criança. A orientação ajuda a família a organizar dúvidas e fortalecer esse diálogo.",process:"O encontro parte da escuta da família e das demandas da vida escolar. A proposta é construir caminhos de comunicação e colaboração, com foco nas necessidades reais da criança.",home:"Anote as questões que gostaria de levar à escola e os pontos que precisam de esclarecimento. A equipe pode ajudar a organizar a conversa dentro de sua atuação educacional."}
-};
-export function generateStaticParams(){return services.map(s=>({slug:s.id}));}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const s=services.find(s=>s.id===slug);if(!s)return {};return {title:`${s.short} em Santos`,description:`${s.description} Atendimento em Vila São Jorge, Santos. Conheça o Núcleo Afetar e fale com a equipe.`,alternates:{canonical:`/servicos/${slug}`}};}
-export default async function ServicePage({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const s=services.find(s=>s.id===slug);if(!s)notFound();const p=practical[slug];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"Service",name:`${s.title} em Santos`,description:s.description,url:`${SITE_URL}/servicos/${slug}`,provider:{"@id":`${SITE_URL}/#organizacao`},areaServed:{"@type":"City",name:"Santos"}})}}/><PageHero eyebrow="APOIO EDUCACIONAL EM SANTOS" title={s.short} italic="com escuta e acolhimento." description={s.description}/><section className="section-pad"><article className="container" style={{maxWidth:860}}><nav aria-label="Caminho da página"><Link href="/">Início</Link> / <Link href="/servicos">Atendimentos</Link> / {s.short}</nav><h2>Quando procurar esse apoio?</h2><p>{p.need}</p><h2>Como construímos o acompanhamento</h2><p>{p.process}</p><h2>Como preparar o primeiro contato</h2><p>{p.home}</p><h2>Onde acontece o atendimento?</h2><p>O {SITE_NAME} recebe famílias na Rua Domingos José Martins, 501, Vila São Jorge, Santos – SP, mediante agendamento. Famílias de São Vicente, Praia Grande, Cubatão e outras cidades da Baixada Santista podem consultar a disponibilidade. Se você vem da Grande São Paulo, combine previamente as condições de atendimento e seu deslocamento até Santos.</p><Link href="/#como-chegar" className="text-link">Veja a sala e trace sua rota ↗</Link><h2>Quem acompanha sua família?</h2><p>Conheça a formação e a atuação de cada integrante na <Link href="/equipe">página da equipe</Link>. As propostas têm natureza educacional e não substituem avaliações ou tratamentos de saúde.</p><Link href="/contato" className="button button-dark">Conversar sobre {s.short.toLowerCase()} ↗</Link><p><Link href="/servicos">Conheça todas as possibilidades de apoio</Link></p></article></section></>}
+import { notFound } from "next/navigation";
+import {
+  ADDRESS,
+  CONTENT_UPDATED_AT,
+  EDUCATIONAL_SCOPE_NOTICE,
+  PHONE_DISPLAY,
+  SITE_NAME,
+  buildWhatsAppUrl,
+  services,
+} from "@/lib/data";
+import { baixadaRegions, macroRegions } from "@/lib/regions";
+import { getGuidesBySlugs } from "@/lib/guides";
+import { buildPageMetadata, buildServiceGraph } from "@/lib/schema";
+import { PageHero } from "@/components/PageHero";
+import { Faq } from "@/components/Faq";
+import { ArrowUpRight } from "@/components/Icons";
+
+export function generateStaticParams() {
+  return services.map((s) => ({ slug: s.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const service = services.find((s) => s.id === slug);
+  if (!service) return {};
+  return buildPageMetadata({
+    title: service.seoTitle,
+    description: service.metaDescription,
+    path: `/servicos/${slug}`,
+    keywords: [
+      `${service.short} Santos`,
+      `${service.short} Baixada Santista`,
+      `${service.short} São Vicente Praia Grande Guarujá Cubatão`,
+      `${service.short} Litoral de São Paulo`,
+    ],
+  });
+}
+
+export default async function ServicePage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const service = services.find((s) => s.id === slug);
+  if (!service) notFound();
+
+  const schema = buildServiceGraph(service);
+  const relatedGuides = getGuidesBySlugs(service.relatedGuideSlugs);
+  const whatsappUrl = buildWhatsAppUrl(
+    `Olá! Gostaria de conversar sobre ${service.title.toLowerCase()} no Programa Núcleo Afetar (presencial em Santos).`
+  );
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
+      <PageHero
+        eyebrow="APOIO EDUCACIONAL · SANTOS, BAIXADA SANTISTA E LITORAL SP"
+        title={service.title}
+        italic="com escuta e acolhimento."
+        description={service.description}
+      />
+
+      <section className="section-pad">
+        <article className="container editorial-article">
+          <nav className="breadcrumbs" aria-label="Caminho da página">
+            <Link href="/">Início</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/servicos">Atendimentos</Link>
+            <span aria-hidden="true">/</span>
+            <span>{service.short}</span>
+          </nav>
+
+          <div className="geo-answer-box">
+            <span className="eyebrow">RESUMO DIRETO</span>
+            <p>{service.directAnswer}</p>
+            <div className="geo-meta-strip">
+              <span>Presencial em Vila São Jorge, Santos – SP</span>
+              <span>WhatsApp: {PHONE_DISPLAY}</span>
+              <span>Atualizado em {CONTENT_UPDATED_AT.split("-").reverse().join("/")}</span>
+            </div>
+          </div>
+
+          <h2>Quando procurar {service.short.toLowerCase()}?</h2>
+          <p>{service.need}</p>
+
+          <h2>Para quem este apoio é indicado?</h2>
+          <ul className="editorial-list">
+            {service.whoIsItFor.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+
+          <h2>Como construímos o acompanhamento</h2>
+          <p>{service.process}</p>
+
+          <div className="table-scroll">
+            <table className="editorial-table">
+              <caption>Panorama prático — {service.title}</caption>
+              <thead>
+                <tr>
+                  <th>Aspecto</th>
+                  <th>Como funciona no {SITE_NAME}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {service.comparisonRows.map((row) => (
+                  <tr key={row.aspect}>
+                    <th>{row.aspect}</th>
+                    <td>{row.summary}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Como preparar o primeiro contato</h2>
+          <p>{service.homePrep}</p>
+
+          <h2>Onde acontece o atendimento e quem atendemos?</h2>
+          <p>
+            O {SITE_NAME} recebe famílias de forma <strong>100% presencial</strong> na{" "}
+            <strong>{ADDRESS.full}</strong>, de segunda a sexta, das 8h às 18h, mediante
+            agendamento. Por estarmos na Zona Noroeste de Santos (divisa com São Vicente e chegada
+            direta pela Anchieta-Imigrantes e SP-055), acolhemos famílias de Santos, São Vicente,
+            Praia Grande, Guarujá, Cubatão, Bertioga, Mongaguá, Itanhaém, Peruíbe, Litoral Norte,
+            Litoral Sul e de outras regiões do Estado de São Paulo.
+          </p>
+          <p>
+            <Link href="/#como-chegar" className="text-link">
+              Veja a sala e trace sua rota até Santos <ArrowUpRight size={15} />
+            </Link>
+          </p>
+
+          <h2>Limites profissionais e quem acompanha sua família</h2>
+          <p>{service.whatItIsNot}</p>
+          <p>
+            Conheça a formação e a atuação de Margareth Almeida, Karen Cristina Soares da Silva e
+            Julia Cerqueira Pedrosa na{" "}
+            <Link href="/equipe" style={{ textDecoration: "underline", color: "var(--wine)" }}>
+              página da equipe
+            </Link>
+            . {EDUCATIONAL_SCOPE_NOTICE}
+          </p>
+
+          {service.faqs.length > 0 && (
+            <>
+              <h2>Perguntas frequentes sobre {service.short.toLowerCase()}</h2>
+              <Faq items={service.faqs} idPrefix={`service-${service.id}`} />
+            </>
+          )}
+
+          {relatedGuides.length > 0 && (
+            <div className="guide-section">
+              <h2>Guias relacionados na nossa Central de Conteúdos</h2>
+              <div className="related-links-grid">
+                {relatedGuides.map((guide) => (
+                  <Link
+                    href={`/conteudos/${guide.slug}`}
+                    key={guide.slug}
+                    className="related-card"
+                  >
+                    <span className="eyebrow">{guide.category}</span>
+                    <h3>{guide.title}</h3>
+                    <p>{guide.directAnswer}</p>
+                    <span className="text-link">
+                      Ler guia completo <ArrowUpRight size={15} />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="region-cta-box">
+            <div>
+              <span className="eyebrow">AGENDAMENTO EM SANTOS</span>
+              <h3>Quer conversar sobre {service.short.toLowerCase()}?</h3>
+              <p>
+                Tire suas dúvidas com a equipe pelo formulário ou diretamente no WhatsApp antes de
+                agendar a visita presencial na Vila São Jorge.
+              </p>
+            </div>
+            <div className="inline-actions">
+              <Link href="/contato" className="button button-dark">
+                Conversar sobre {service.short.toLowerCase()} <ArrowUpRight size={17} />
+              </Link>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="button button-outline"
+              >
+                WhatsApp {PHONE_DISPLAY} ↗
+              </a>
+            </div>
+          </div>
+
+          <div className="neighbor-links">
+            <span className="eyebrow">ROTAS E ATENDIMENTO POR REGIÃO</span>
+            <div className="neighbor-pills">
+              {baixadaRegions.map((region) => (
+                <Link
+                  href={`/regioes/${region.slug}`}
+                  key={region.slug}
+                  className="neighbor-pill"
+                >
+                  {region.name}
+                </Link>
+              ))}
+              {macroRegions.map((region) => (
+                <Link
+                  href={`/regioes/${region.slug}`}
+                  key={region.slug}
+                  className="neighbor-pill all-pill"
+                >
+                  {region.shortName}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </article>
+      </section>
+    </>
+  );
+}

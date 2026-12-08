@@ -24,7 +24,22 @@ jobs:
           test -f public/icon.svg || test -f app/icon.svg
           node - <<'NODE'
           const routes = require('./.next/server/app-paths-manifest.json');
-          for (const route of ['/page', '/sobre/page', '/servicos/page', '/equipe/page', '/contato/page', '/privacidade/page']) {
+          for (const route of [
+            '/page',
+            '/sobre/page',
+            '/servicos/page',
+            '/servicos/[slug]/page',
+            '/regioes/page',
+            '/regioes/[slug]/page',
+            '/conteudos/page',
+            '/conteudos/[slug]/page',
+            '/equipe/page',
+            '/contato/page',
+            '/privacidade/page',
+            '/llms-full.txt/route',
+            '/knowledge.json/route',
+            '/feed.xml/route',
+          ]) {
             if (!routes[route]) throw new Error(`Página ausente no build: ${route}`);
           }
           NODE

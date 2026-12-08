@@ -33,15 +33,17 @@ type Dados={range:{days:number;from:string;to:string};totals:{views:number;visit
   sources:Par[];countries:Par[];regions:Par[];cities:Par[];devices:Par[];events:{label:string;n:number;visitors:number}[];
   hours:{hour:number;views:number}[];recent:{at:number;path:string;city:string|null;region:string|null;country:string|null;device:string;source:string}[]};
 
-const PAGINAS:Record<string,string>={"/":"Início","/servicos":"Serviços","/sobre":"Sobre","/equipe":"Equipe","/contato":"Contato",
+const PAGINAS:Record<string,string>={"/":"Início","/servicos":"Serviços","/regioes":"Regiões atendidas","/sobre":"Sobre","/equipe":"Equipe","/contato":"Contato",
   "/perguntas-frequentes":"Perguntas frequentes","/conteudos":"Conteúdos","/privacidade":"Privacidade","/termos-de-uso":"Termos de uso","/acessibilidade":"Acessibilidade","/cookies":"Cookies"};
 const ACOES:Record<string,string>={formulario_enviado:"Formulários enviados",whatsapp:"Cliques no WhatsApp",instagram:"Cliques no Instagram",
   email:"Cliques no e-mail",telefone:"Cliques no telefone",como_chegar:"Pediram rota (como chegar)"};
 const APARELHOS:Record<string,string>={mobile:"Celular",desktop:"Computador",tablet:"Tablet"};
-const ORIGENS:Record<string,string>={direto:"Direto (digitou ou salvou)","www.google.com":"Google","www.instagram.com":"Instagram","l.instagram.com":"Instagram",
-  "instagram":"Instagram","m.facebook.com":"Facebook","l.facebook.com":"Facebook","www.bing.com":"Bing","chatgpt.com":"ChatGPT"};
+const ORIGENS:Record<string,string>={direto:"Direto (digitou ou salvou)","www.google.com":"Google","www.google.com.br":"Google Brasil","www.instagram.com":"Instagram","l.instagram.com":"Instagram",
+  "instagram":"Instagram","m.facebook.com":"Facebook","l.facebook.com":"Facebook","www.bing.com":"Bing","bing.com":"Bing",
+  "chatgpt.com":"ChatGPT (IA)","chat.openai.com":"ChatGPT (IA)","perplexity.ai":"Perplexity (IA)","www.perplexity.ai":"Perplexity (IA)",
+  "claude.ai":"Claude (IA)","gemini.google.com":"Gemini (IA)","copilot.microsoft.com":"Copilot (IA)","search.brave.com":"Brave Search","duckduckgo.com":"DuckDuckGo"};
 const nf=new Intl.NumberFormat("pt-BR");
-const nomePagina=(p:string)=>PAGINAS[p]||(p.startsWith("/conteudos/")?"Conteúdo: "+p.slice(11).replace(/-/g," "):p);
+const nomePagina=(p:string)=>PAGINAS[p]||(p.startsWith("/conteudos/")?"Guia: "+p.slice(11).replace(/-/g," "):p.startsWith("/regioes/")?"Região: "+p.slice(9).replace(/-/g," "):p.startsWith("/servicos/")?"Serviço: "+p.slice(10).replace(/-/g," "):p);
 
 function Lista({titulo,itens,vazio="Ainda sem dados"}:{titulo:string;itens:{k:string;v:number}[];vazio?:string}){
   const max=Math.max(1,...itens.map(i=>i.v));

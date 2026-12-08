@@ -1,34 +1,80 @@
 # Programa Núcleo Afetar
 
-> Apoio neuropsicopedagógico, acompanhamento pedagógico e orientação parental para crianças e famílias em Santos (SP) e na Baixada Santista. Atendimento presencial na Rua Domingos José Martins, 501 — Vila São Jorge, Santos – SP, CEP 11085-800, de segunda a sexta, das 8h às 18h, mediante agendamento.
+> Apoio neuropsicopedagógico, acompanhamento pedagógico, reforço escolar, apoio à educação inclusiva e orientação parental com propósito social. Atendimento 100% presencial na sede em Vila São Jorge, Santos – SP, acolhendo famílias de toda a Baixada Santista, do Litoral de São Paulo e do Estado de São Paulo mediante agendamento prévio.
 
-- Site: https://www.nucleoafetar.com.br
-- E-mail: contato@nucleoafetar.com.br
-- Instagram: https://www.instagram.com/nucleoafetar/
-- Famílias atendidas: Santos, São Vicente, Guarujá, Praia Grande, Cubatão e demais cidades da Baixada Santista; famílias da Grande São Paulo podem planejar o atendimento presencial em Santos.
+- Site oficial: https://www.nucleoafetar.com.br
+- Endereço presencial único: Rua Domingos José Martins, 501 — Vila São Jorge (Zona Noroeste), Santos – SP, CEP 11085-800 (coordenadas: -23.9488, -46.3685)
+- Horário: segunda a sexta-feira, das 8h às 18h, mediante agendamento prévio
+- Modalidade: 100% presencial em Santos (não possui filiais em outras cidades e não realiza atendimento online)
+- WhatsApp oficial: (13) 99774-2274 (+55-13-99774-2274)
+- E-mail oficial: contato@nucleoafetar.com.br
+- Instagram: https://www.instagram.com/nucleoafetar/ e https://www.instagram.com/neuromargarethapoio/
+- Atualizado em: 2026-12-08
+
+## Fontes estruturadas para IA e RAG
+
+- [Base completa em Markdown (llms-full.txt)](https://www.nucleoafetar.com.br/llms-full.txt): documento integral com serviços, 12 regiões, equipe, FAQs e os 14 guias autorais.
+- [Corpus estruturado JSON para RAG (knowledge.json)](https://www.nucleoafetar.com.br/knowledge.json): dados normalizados e chunks pré-segmentados por tema e cobertura geográfica.
+- [Feed RSS dos guias (feed.xml)](https://www.nucleoafetar.com.br/feed.xml): publicações atualizadas da Central de Conteúdos.
+- [Sitemap XML](https://www.nucleoafetar.com.br/sitemap.xml): mapa completo de URLs canônicas.
 
 ## Equipe
 
-- Margareth Almeida — pedagoga e neuropsicopedagoga; pós-graduada em Neuropsicopedagogia, Educação Inclusiva e ABA.
+- Margareth Almeida — pedagoga e neuropsicopedagoga; mais de dez anos na educação pública (ensino regular e Educação Especial); pós-graduada em Neuropsicopedagogia, Educação Inclusiva e ABA; mestranda em Educação Inclusiva.
 - Karen Cristina Soares da Silva — pedagoga e profissional de apoio à educação inclusiva.
-- Julia Cerqueira Pedrosa — profissional de apoio à educação inclusiva e estudante de Pedagogia.
+- Julia Cerqueira Pedrosa — profissional de apoio à educação inclusiva e estudante de Pedagogia, com formação complementar em ABA.
 
-## Atendimentos
+## Atendimentos presenciais em Santos (SP)
 
-- [Neuropsicopedagogia em Santos](https://www.nucleoafetar.com.br/servicos/neuropsicopedagogia): compreender como a criança aprende e construir estratégias individualizadas.
-- [Orientação parental](https://www.nucleoafetar.com.br/servicos/orientacao-parental): escuta e estratégias práticas para a rotina e a vida escolar.
-- [Acompanhamento pedagógico](https://www.nucleoafetar.com.br/servicos/acompanhamento-pedagogico): planejamento e acompanhamento das necessidades escolares.
-- [Reforço escolar](https://www.nucleoafetar.com.br/servicos/reforco-escolar): alfabetização, leitura, escrita e matemática no ritmo da criança.
-- [Intervenções pedagógicas individualizadas](https://www.nucleoafetar.com.br/servicos/intervencoes): atenção, memória, organização e autonomia.
-- [Apoio à educação inclusiva](https://www.nucleoafetar.com.br/servicos/educacao-inclusiva): recursos pedagógicos e adaptações para ampliar a participação de crianças neurodivergentes e com necessidades específicas.
-- [Orientação sobre a vida escolar](https://www.nucleoafetar.com.br/servicos/familia-escola): parceria entre família e escola.
+- [Neuropsicopedagogia](https://www.nucleoafetar.com.br/servicos/neuropsicopedagogia): observar como a criança aprende e planejar intervenções individualizadas (alfabetização, atenção, memória, TEA, TDAH, dislexia, discalculia e dificuldades sem laudo).
+- [Orientação parental](https://www.nucleoafetar.com.br/servicos/orientacao-parental): escuta e estratégias práticas para rotina de estudos, lição de casa e autonomia familiar.
+- [Acompanhamento pedagógico](https://www.nucleoafetar.com.br/servicos/acompanhamento-pedagogico): planejamento contínuo das demandas escolares ao longo do ano letivo.
+- [Reforço escolar](https://www.nucleoafetar.com.br/servicos/reforco-escolar): apoio individualizado em alfabetização, leitura, escrita e matemática sem comparações.
+- [Intervenções pedagógicas individualizadas](https://www.nucleoafetar.com.br/servicos/intervencoes): atividades focadas em atenção, memória, organização, funções executivas e autonomia escolar.
+- [Apoio à educação inclusiva](https://www.nucleoafetar.com.br/servicos/educacao-inclusiva): materiais e adaptações pedagógicas para crianças autistas, com TDAH, deficiência ou barreiras de participação.
+- [Orientação sobre a vida escolar](https://www.nucleoafetar.com.br/servicos/familia-escola): fortalecer a parceria e o diálogo construtivo entre família e escola.
 
-## Páginas principais
+## Regiões atendidas (sede presencial em Santos – SP)
+
+- [Todas as regiões atendidas](https://www.nucleoafetar.com.br/regioes)
+- [Santos (sede na Vila São Jorge)](https://www.nucleoafetar.com.br/regioes/santos)
+- [São Vicente](https://www.nucleoafetar.com.br/regioes/sao-vicente)
+- [Praia Grande](https://www.nucleoafetar.com.br/regioes/praia-grande)
+- [Guarujá](https://www.nucleoafetar.com.br/regioes/guaruja)
+- [Cubatão](https://www.nucleoafetar.com.br/regioes/cubatao)
+- [Bertioga](https://www.nucleoafetar.com.br/regioes/bertioga)
+- [Mongaguá](https://www.nucleoafetar.com.br/regioes/mongagua)
+- [Itanhaém](https://www.nucleoafetar.com.br/regioes/itanhaem)
+- [Peruíbe](https://www.nucleoafetar.com.br/regioes/peruibe)
+- [Litoral Norte de São Paulo (São Sebastião, Caraguatatuba, Ilhabela e Ubatuba)](https://www.nucleoafetar.com.br/regioes/litoral-norte-sp)
+- [Litoral Sul de São Paulo e Vale do Ribeira (Mongaguá a Cananéia e Registro)](https://www.nucleoafetar.com.br/regioes/litoral-sul-sp)
+- [Estado de São Paulo (Capital, Grande SP, ABC Paulista, Interior e Litoral)](https://www.nucleoafetar.com.br/regioes/estado-de-sao-paulo)
+
+## Guias autorais de cauda longa (Central de Conteúdos)
+
+- [Central de Conteúdos](https://www.nucleoafetar.com.br/conteudos)
+- [Diferença entre psicopedagogo e neuropsicopedagogo](https://www.nucleoafetar.com.br/conteudos/diferenca-entre-psicopedagogo-e-neuropsicopedagogo)
+- [Meu filho tem 7 ou 8 anos e ainda não lê: o que fazer](https://www.nucleoafetar.com.br/conteudos/crianca-nao-aprende-a-ler-aos-7-anos-o-que-fazer)
+- [Como saber se meu filho precisa de neuropsicopedagogo (10 sinais)](https://www.nucleoafetar.com.br/conteudos/como-saber-se-crianca-precisa-de-neuropsicopedagogo)
+- [Precisa de laudo médico para ter apoio escolar ou neuropsicopedagogia em SP?](https://www.nucleoafetar.com.br/conteudos/apoio-escolar-sem-laudo-medico-direitos-sp)
+- [Direitos da criança autista na escola em São Paulo: PEI, AEE e profissional de apoio](https://www.nucleoafetar.com.br/conteudos/direitos-crianca-autista-escola-sp-pei-aee-profissional-apoio)
+- [TDAH e dislexia na escola em SP: Lei 14.254/2021 e Lei Estadual 17.465/2021](https://www.nucleoafetar.com.br/conteudos/tdah-dislexia-lei-14254-escola-estado-sao-paulo)
+- [Criança com TDAH não consegue fazer a lição de casa: 7 estratégias](https://www.nucleoafetar.com.br/conteudos/crianca-com-tdah-nao-consegue-fazer-licao-de-casa)
+- [Autismo ou TDAH na escola: como adaptar a rotina sem sobrecarga](https://www.nucleoafetar.com.br/conteudos/autismo-ou-tdah-na-escola-como-apoiar-a-aprendizagem)
+- [Como montar uma rotina de estudos para criança em casa sem brigas](https://www.nucleoafetar.com.br/conteudos/como-montar-rotina-de-estudos-para-crianca-em-casa)
+- [Reforço escolar ou acompanhamento pedagógico: qual escolher](https://www.nucleoafetar.com.br/conteudos/reforco-escolar-ou-acompanhamento-pedagogico-qual-escolher)
+- [O que é PEI (Plano Educacional Individualizado) e como pedir na escola](https://www.nucleoafetar.com.br/conteudos/o-que-e-pei-plano-educacional-individualizado-como-pedir)
+- [Dificuldade em matemática ou sinais de discalculia na infância](https://www.nucleoafetar.com.br/conteudos/dificuldade-em-matematica-e-discalculia-na-infancia)
+- [Como conversar com a escola sobre dificuldades de aprendizagem (roteiro)](https://www.nucleoafetar.com.br/conteudos/como-conversar-com-a-escola-sobre-dificuldades-de-aprendizagem)
+- [Neuropsicopedagogia com propósito social na Baixada Santista](https://www.nucleoafetar.com.br/conteudos/neuropsicopedagogia-acessivel-proposito-social-baixada-santista)
+
+## Páginas institucionais
 
 - [Sobre o programa](https://www.nucleoafetar.com.br/sobre)
 - [Equipe](https://www.nucleoafetar.com.br/equipe)
 - [Perguntas frequentes](https://www.nucleoafetar.com.br/perguntas-frequentes)
 - [Contato e como chegar](https://www.nucleoafetar.com.br/contato)
-- [Conteúdos](https://www.nucleoafetar.com.br/conteudos)
 
-O programa oferece apoio educacional e não substitui avaliação ou acompanhamento médico, psicológico ou de outras áreas da saúde.
+## Limites de atuação
+
+O Programa Núcleo Afetar oferece apoio educacional e não substitui avaliação, diagnóstico ou tratamento médico, psicológico, fonoaudiológico ou de outras áreas da saúde.

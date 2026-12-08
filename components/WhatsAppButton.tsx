@@ -1,10 +1,10 @@
-const message = "Olá! Gostaria de saber mais sobre os atendimentos do Núcleo Afetar.";
+import { buildWhatsAppUrl } from "@/lib/data";
 
 export function WhatsAppButton() {
   return (
     <a
       className="whatsapp-float"
-      href={`https://wa.me/5513997742274?text=${encodeURIComponent(message)}`}
+      href={buildWhatsAppUrl()}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Conversar com o Núcleo Afetar pelo WhatsApp (abre em nova aba)"
