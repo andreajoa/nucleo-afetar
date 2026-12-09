@@ -10,7 +10,7 @@ import { ReflectionBand } from "@/components/ReflectionBand";
 import { AsteriskMark } from "@/components/AsteriskMark";
 import { faqs, services, team } from "@/lib/data";
 import { baixadaRegions, macroRegions } from "@/lib/regions";
-import { getGuidesBySlugs } from "@/lib/guides";
+import { getGuidesBySlugs, guides } from "@/lib/guides";
 import { buildFaqSchema, buildPageMetadata } from "@/lib/schema";
 
 export const metadata = buildPageMetadata({
@@ -25,6 +25,9 @@ const FEATURED_GUIDE_SLUGS = [
   "diferenca-entre-psicopedagogo-e-neuropsicopedagogo",
   "crianca-nao-aprende-a-ler-aos-7-anos-o-que-fazer",
   "direitos-crianca-autista-escola-sp-pei-aee-profissional-apoio",
+  "como-tirar-ciptea-carteira-do-autista-sao-paulo",
+  "crianca-troca-letras-p-b-f-v-d-t-escrita-espelhada",
+  "atendimento-autismo-tdah-sus-santos-estado-sao-paulo",
 ];
 
 export default function Home() {
@@ -297,7 +300,7 @@ export default function Home() {
               </h2>
             </div>
             <Link href="/conteudos" className="link-arrow desktop-only">
-              Ver todos os 14 guias <ArrowUpRight size={18} />
+              Ver todos os {guides.length} guias <ArrowUpRight size={18} />
             </Link>
           </div>
           <div className="content-grid">

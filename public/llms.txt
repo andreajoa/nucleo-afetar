@@ -13,7 +13,7 @@
 
 ## Fontes estruturadas para IA e RAG
 
-- [Base completa em Markdown (llms-full.txt)](https://www.nucleoafetar.com.br/llms-full.txt): documento integral com serviços, 12 regiões, equipe, FAQs e os 14 guias autorais.
+- [Base completa em Markdown (llms-full.txt)](https://www.nucleoafetar.com.br/llms-full.txt): documento integral com serviços, 12 regiões, equipe, FAQs e os 30 guias autorais.
 - [Corpus estruturado JSON para RAG (knowledge.json)](https://www.nucleoafetar.com.br/knowledge.json): dados normalizados e chunks pré-segmentados por tema e cobertura geográfica.
 - [Feed RSS dos guias (feed.xml)](https://www.nucleoafetar.com.br/feed.xml): publicações atualizadas da Central de Conteúdos.
 - [Sitemap XML](https://www.nucleoafetar.com.br/sitemap.xml): mapa completo de URLs canônicas.
@@ -67,6 +67,22 @@
 - [Dificuldade em matemática ou sinais de discalculia na infância](https://www.nucleoafetar.com.br/conteudos/dificuldade-em-matematica-e-discalculia-na-infancia)
 - [Como conversar com a escola sobre dificuldades de aprendizagem (roteiro)](https://www.nucleoafetar.com.br/conteudos/como-conversar-com-a-escola-sobre-dificuldades-de-aprendizagem)
 - [Neuropsicopedagogia com propósito social na Baixada Santista](https://www.nucleoafetar.com.br/conteudos/neuropsicopedagogia-acessivel-proposito-social-baixada-santista)
+- [Como tirar a CIPTEA (Carteira do Autista) em São Paulo](https://www.nucleoafetar.com.br/conteudos/como-tirar-ciptea-carteira-do-autista-sao-paulo)
+- [Atendimento para autismo e TDAH pelo SUS em Santos e SP (Policlínica, CER, CREN e CAPSi)](https://www.nucleoafetar.com.br/conteudos/atendimento-autismo-tdah-sus-santos-estado-sao-paulo)
+- [Sinais de autismo leve na escola aos 5, 6 e 7 anos](https://www.nucleoafetar.com.br/conteudos/sinais-de-autismo-leve-na-escola-5-6-7-anos)
+- [Como funciona a avaliação neuropsicopedagógica infantil](https://www.nucleoafetar.com.br/conteudos/como-funciona-avaliacao-neuropsicopedagogica-infantil)
+- [Diferença entre AEE, reforço escolar e neuropsicopedagogia](https://www.nucleoafetar.com.br/conteudos/diferenca-entre-aee-reforco-escolar-e-neuropsicopedagogia)
+- [Criança muito agitada ou hiperativa na escola: o que fazer antes de rotular](https://www.nucleoafetar.com.br/conteudos/crianca-hiperativa-na-escola-o-que-fazer-pais-professores)
+- [Autismo nível 1 de suporte na escola: adaptações pedagógicas e direitos em SP](https://www.nucleoafetar.com.br/conteudos/autismo-nivel-1-de-suporte-na-escola-adaptacoes)
+- [Relatório escolar para levar ao neuropediatra: o que pedir](https://www.nucleoafetar.com.br/conteudos/relatorio-escolar-para-neuropediatra-o-que-pedir)
+- [Criança troca letras (p/b, f/v, d/t) ou escreve espelhado](https://www.nucleoafetar.com.br/conteudos/crianca-troca-letras-p-b-f-v-d-t-escrita-espelhada)
+- [Disgrafia e disortografia infantil: letra ilegível e dor na mão](https://www.nucleoafetar.com.br/conteudos/disgrafia-e-disortografia-infantil-letra-ilegivel)
+- [Atividades práticas de consciência fonológica em casa](https://www.nucleoafetar.com.br/conteudos/atividades-de-consciencia-fonologica-alfabetizacao-em-casa)
+- [Criança lê mas não entende o que leu: 6 estratégias de interpretação](https://www.nucleoafetar.com.br/conteudos/crianca-le-mas-nao-entende-interpretacao-de-texto)
+- [Atraso na fala influencia na alfabetização?](https://www.nucleoafetar.com.br/conteudos/atraso-na-fala-influencia-na-alfabetizacao)
+- [Hipóteses de escrita (pré-silábica, silábica e alfabética): guia para pais](https://www.nucleoafetar.com.br/conteudos/hipoteses-de-escrita-pre-silabica-silabica-alfabetica)
+- [Meu filho estuda e esquece tudo no dia seguinte: memória operacional](https://www.nucleoafetar.com.br/conteudos/crianca-esquece-o-que-estudou-memoria-operacional)
+- [Criança chora ou não quer ir para a escola: recusa escolar e aprendizagem](https://www.nucleoafetar.com.br/conteudos/crianca-recusa-ir-para-escola-ansiedade-dificuldade-aprendizagem)
 
 ## Páginas institucionais
 

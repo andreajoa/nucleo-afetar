@@ -17,8 +17,8 @@ Branch: `feat/seo-geo-litoral-sp` (a partir de `main`)
    - 9 cidades da Baixada Santista: `santos`, `sao-vicente`, `praia-grande`, `guaruja`, `cubatao`, `bertioga`, `mongagua`, `itanhaem`, `peruibe`.
    - 3 hubs macrorregionais: `litoral-norte-sp`, `litoral-sul-sp`, `estado-de-sao-paulo`.
    - Conteúdo não duplicado (anti-doorway): vias e rotas reais até a Vila São Jorge (Zona Noroeste de Santos), bairros atendidos, perfil local de demandas escolares, tabela logística, FAQs específicas por localidade e malha de links internos entre cidades vizinhas.
-3. **Central de Conhecimento + 14 Guias Long-Tail (`/conteudos` e `/conteudos/[slug]`):**
-   - 14 artigos autorais em formato **Answer-First / GEO-RAG** (TL;DR no topo, H2 em formato de pergunta com resposta direta nos primeiros períodos, tabelas comparativas, checklists, citações legais/oficiais — LDB, BNCC, LBI 13.146/2015, Lei 12.764/2012, Lei 14.254/2021, Lei Estadual SP 17.465/2021, SBNPp — FAQ estruturada, autoria assinada por Margareth Almeida com credenciais e revisão da equipe).
+3. **Central de Conhecimento + 30 Guias Long-Tail (`/conteudos` e `/conteudos/[slug]`):**
+   - 30 artigos autorais (14 da onda 1 + 16 da onda 2 de alto volume em SP: CIPTEA em SP, SUS/Policlínica/CER/CREN/CAPSi em Santos e SP, sinais de autismo leve na escola, avaliação neuropsicopedagógica, AEE vs. reforço, criança agitada, autismo nível 1, relatório escolar para neuropediatra, troca de letras p/b/f/v/d/t e escrita espelhada, disgrafia/disortografia, atividades de consciência fonológica, interpretação de texto, atraso na fala e alfabetização, hipóteses de escrita, memória operacional e recusa escolar) em formato **Answer-First / GEO-RAG**.
    - Preservação das 3 publicações externas de Margareth Almeida no jornal *O Centro-Oeste* em bloco separado.
 
 ## 3. Camada Técnica Cutting-Edge (SEO + GEO + RAG)
