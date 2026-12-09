@@ -69,6 +69,11 @@ export const metadata: Metadata = {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
     apple: "/apple-icon.png",
   },
+  verification: {
+    other: {
+      "msvalidate.01": "44BB1F5090F19C32CDB3EB2C3D47CBF9",
+    },
+  },
 };
 
 export const viewport: Viewport = {
